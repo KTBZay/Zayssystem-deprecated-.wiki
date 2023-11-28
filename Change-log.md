@@ -1,4 +1,4 @@
-# Version 1.3.9
+# Version 1.3.9 (Current)
 - Updated Zays Endpoint
 - Added new "ZaysFramework" Property
 - Updated Express in 32x and 64xs
@@ -84,7 +84,7 @@
 # Version 1.1.2 - (Alpha)
 - Fixed bugs
 
-# Version 1.1.1 - (Current)
+# Version 1.1.1 - 
 - Fixed bugs
 
 # Version 1.1.0 - (Alpha)
