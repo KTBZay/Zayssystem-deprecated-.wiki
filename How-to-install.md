@@ -1,7 +1,13 @@
 # How to install
 `npm i zayssystem`
  
-Or go to [releases](https://github.com/KTBZay/Zayssystem/releases)
+OR
+
+`npm i zaysclient`
+
+OR 
+
+Go to [releases](https://github.com/KTBZay/Zayssystem/releases)
 
 # How to install Zays system source code 
 
