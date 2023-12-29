@@ -34,5 +34,5 @@ client.create(data={id,token})
 client.get(url);
 `
 `
-client.post(url, data = {form: {}}
+client.post(url, data = {form: {}})
 `
