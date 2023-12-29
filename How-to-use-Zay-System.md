@@ -1,56 +1,38 @@
-# How to use (Express/Dns - 32x)
-```
-const {Interface32x} = require('zayssystem');
-const interface32x = new Interface32x();
-const interface_express32x = new interface32x.ExpressServer(port, {name: string});
-```
-```
-const {Interface32x} = require('zayssystem');
-const interface32x = new Interface32x();
-const interface_dns_server32x = new interface32x.dns_server();
-```
+# How to use our package
 
-# How to use (Express/Sqlite - 64x)
-```
-const {Interface64x} = require('zayssystem');
-const interface64x = new Interface64x();
-const interface_express64x = new interface64x.CreateExpress({
-    Name: string,
-    Admin: {},
-    Port: number
-})
-```
-```
-const {Interface64x} = require('zayssystem');
-const interface64x = new Interface64x();
-const interface_sqlite3_64x = new interface64x.CreateDB({dbloc: string, dbname: strimg});
-interface_sqlite3_64x.Create({
-    tablename:  string,
-    args: {
-        args1:  string,
-        args2:  string,
-        args3:  string
-    }
-})
-interface_sqlite3_64x.UploadData({
-    tablename: string,
-    table: {
-        arg1:  string,
-        arg2:  string,
-        arg3:  string
-    },
-    Upload: {
-        data1:  string,
-        data2:  string,
-        data3:  string
-    }
-})
-interface_sqlite3_64x.GrabData({
-    tablename: string,
-    table: {
-        arg1: string,
-        arg2:  string,
-        arg3: string
-    }
-})
-```
+1. Create a directory and run `npm init -y`
+2. In the same cmd run `npm i zayssystem` OR `npm i zaysclient`
+3. Go to [Developers](https://discord.com/developers) and grab your bots id and token
+4. Create a config.json in the same folder
+5. Add token and id to the file
+`
+ {
+"token": "", 
+"id": ""
+}
+`
+6. Create a main.js file
+7. Include our token and id by doing const {id, token} = require('./config')
+8. Require the class Zayjs OR ZaysClient
+`
+ const {token, id} = require("./config")
+ const {Zayjs} = require('zayssystem')
+ /// or replace Zayjs with ZaysClient
+`
+9. Create the client
+`
+const client = new ZaysClient() OR new Zayjs()
+`
+10. Login the bot
+`
+client.create(data={id,token})
+`
+
+# Other features
+
+`
+client.get(url);
+`
+`
+client.post(url, data = {form: {}}
+`
